@@ -1,0 +1,86 @@
+<section id="why-us">
+    <h2>Чому обирають GREK?</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Досвід</h3>
+            <p>Багаторічний досвід у сфері ремонту та будівництва.</p>
+        </div>
+
+        <div class="card">
+            <h3>Якість</h3>
+            <p>Працюємо тільки перевіреними технологіями та матеріалами.</p>
+        </div>
+
+        <div class="card">
+            <h3>Гарантія</h3>
+            <p>Надаємо гарантію на виконані роботи.</p>
+        </div>
+
+        <div class="card">
+            <h3>Терміни</h3>
+            <p>Дотримуємося погоджених термінів виконання.</p>
+        </div>
+    </div>
+</section>
+
+<section id="reviews">
+    <h2>Відгуки клієнтів</h2>
+
+    <div class="card">
+        <p>
+            "Замовляли ремонт квартири під ключ. Роботи виконані якісно та вчасно.
+            Рекомендуємо!"
+        </p>
+        <strong>— Олександр, Луцьк</strong>
+    </div>
+
+    <div class="card">
+        <p>
+            "Дуже задоволені фасадними роботами. Все зроблено акуратно та професійно."
+        </p>
+        <strong>— Ірина, Волинська область</strong>
+    </div>
+
+    <div class="card">
+        <p>
+            "Монтаж гіпсокартону та штукатурка на високому рівні.
+            Дякуємо за відповідальний підхід."
+        </p>
+        <strong>— Андрій, Луцьк</strong>
+    </div>
+</section>
+
+<section id="contact-form">
+    <h2>Залишити заявку</h2>
+
+    <form action="#" method="post">
+        <input type="text" name="name" placeholder="Ваше ім'я" required>
+
+        <input type="tel" name="phone" placeholder="Ваш телефон" required>
+
+        <textarea name="message"
+                  placeholder="Опишіть необхідні роботи"
+                  rows="5"></textarea>
+
+        <button type="submit">Відправити заявку</button>
+    </form>
+</section>
+
+<section id="contacts">
+    <h2>Контакти</h2>
+
+    <p><strong>GREK</strong></p>
+    <p>📍 Луцьк, Волинська область</p>
+    <p>📞 <a href="tel:0756236787">0756236787</a></p>
+
+    <p>
+        <a href="viber://chat?number=0756236787">
+            Viber
+        </a>
+        |
+        <a href="https://t.me/yourtelegram">
+            Telegram
+        </a>
+    </p>
+</section>
